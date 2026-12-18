@@ -1,0 +1,10 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Raw audio files (keep repo lightweight)
+audio_logs/*.mp3
+audio_logs/*.webm
